@@ -1,0 +1,41 @@
+name: Publish v0.1.0 to PyPI
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: publish-pypi
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'endvater/fincrime-mcp-server' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: pypi
+      url: https://pypi.org/project/fincrime-mcp-server/0.1.0/
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - name: Fetch and verify the two reviewed GitHub release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir dist
+          cd dist
+          gh release download v0.1.0 --repo endvater/fincrime-mcp-server \
+            --pattern fincrime_mcp_server-0.1.0-py3-none-any.whl \
+            --pattern fincrime_mcp_server-0.1.0.tar.gz
+          sha256sum --strict --check - <<'SUMS'
+          4b80d24e81dda4b1899a0214c6ec38e32a3788d3a3f4f1789974a3c235c8b812  fincrime_mcp_server-0.1.0-py3-none-any.whl
+          8508379dc0376a679f92cb06ec8f99be36f178ae04ae949a690638db1e219dc8  fincrime_mcp_server-0.1.0.tar.gz
+          SUMS
+      - name: Publish with PyPI Trusted Publishing
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # release/v1
+        with:
+          skip-existing: true
