@@ -1,0 +1,7 @@
+**
+!pyproject.toml
+!uv.lock
+!README.md
+!LICENSE
+!src/fincrime_mcp/**/*.py
+!src/fincrime_mcp/data/*.json

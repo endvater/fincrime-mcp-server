@@ -1,0 +1,288 @@
+[
+  {
+    "title": "Trade-based money laundering through mispricing",
+    "source": "FATF / Egmont Group",
+    "url": "https://www.fatf-gafi.org/en/publications/Methodsandtrends/Trade-based-money-laundering-indicators.html",
+    "as_of": "2021-03-11",
+    "summary": "An importer and exporter can transfer value by distorting what one pays for a shipment.",
+    "indicators": [
+      "The unit price differs sharply from comparable orders for the same grade of goods.",
+      "The amount invoiced conflicts with the agreed price or the quantity shipped."
+    ],
+    "review": "Do freight terms, currency, discounts or quality explain the difference?",
+    "keywords": [
+      "TBML",
+      "trade finance",
+      "over-invoicing",
+      "under-invoicing",
+      "invoice fraud",
+      "Handelsbasierte Geldwäsche",
+      "Außenhandel",
+      "Überfakturierung",
+      "Unterfakturierung",
+      "Rechnungsbetrug"
+    ]
+  },
+  {
+    "title": "Unexplained third-party settlement of trade invoices",
+    "source": "FATF / Egmont Group",
+    "url": "https://www.fatf-gafi.org/en/publications/Methodsandtrends/Trade-based-money-laundering-indicators.html",
+    "as_of": "2021-03-11",
+    "summary": "A supplier invoice may serve as cover for a transfer to a party outside the documented trade.",
+    "indicators": [
+      "The account receiving payment belongs to a different entity from the named exporter.",
+      "The goods purchased fall outside the buyer’s known business activities."
+    ],
+    "review": "Can the parties document an agency, factoring or group treasury arrangement?",
+    "keywords": [
+      "TBML",
+      "trade-based money laundering",
+      "trade finance",
+      "third party",
+      "invoice",
+      "Handelsbasierte Geldwäsche",
+      "Handelsfinanzierung",
+      "Drittzahlung",
+      "Rechnung"
+    ]
+  },
+  {
+    "title": "Shell company ownership chains",
+    "source": "FATF / Egmont Group",
+    "url": "https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Methodsandtrends/Concealment-beneficial-ownership.html",
+    "as_of": "2018-07-18",
+    "summary": "A series of legal entities can make it hard to identify who controls an asset or receives its proceeds.",
+    "indicators": [
+      "Several intermediate companies have no apparent operational role.",
+      "Ownership records stop at another company without identifying the individuals in control."
+    ],
+    "review": "What commercial role does each company serve and who can direct the use of funds?",
+    "keywords": [
+      "beneficial ownership",
+      "beneficial owner",
+      "shell companies",
+      "UBO",
+      "KYB",
+      "KYC",
+      "Briefkastenfirma",
+      "Briefkastengesellschaft",
+      "Firmengeflecht",
+      "wirtschaftlich Berechtigter",
+      "wirtschaftlich Berechtigte"
+    ]
+  },
+  {
+    "title": "Concealed control through nominees",
+    "source": "FATF / Egmont Group",
+    "url": "https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Methodsandtrends/Concealment-beneficial-ownership.html",
+    "as_of": "2018-07-18",
+    "summary": "A person named as a director or shareholder may act for an undisclosed principal.",
+    "indicators": [
+      "A third party makes business decisions that the named director cannot explain.",
+      "The shareholder acts on instructions but the records do not identify who gives them."
+    ],
+    "review": "Which mandates or contracts establish who can issue instructions and who benefits?",
+    "keywords": [
+      "beneficial ownership",
+      "nominee director",
+      "nominee shareholder",
+      "UBO",
+      "KYB",
+      "trust",
+      "Strohmann",
+      "Strohleute",
+      "Treuhänder",
+      "wirtschaftlich Berechtigter"
+    ]
+  },
+  {
+    "title": "Money mule accounts and rapid pass-through payments",
+    "source": "FATF / Egmont Group / INTERPOL",
+    "url": "https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Methodsandtrends/illicit-financial-flows-cyber-enabled-fraud.html",
+    "as_of": "2023-11-09",
+    "summary": "Fraud proceeds may pass through a recruited intermediary’s account. The account holder may also be a victim of deception.",
+    "indicators": [
+      "New incoming payments are quickly forwarded with no clear connection to the account holder’s activity.",
+      "An alleged employer asks a recruit to receive and forward company funds through a private account."
+    ],
+    "review": "Who instructed the transfers and what service was the account holder expected to provide?",
+    "keywords": [
+      "money mules",
+      "mule account",
+      "layering",
+      "job scam",
+      "romance scam",
+      "social engineering",
+      "Finanzagent",
+      "Geldkurier",
+      "Durchlaufkonto",
+      "Jobbetrug",
+      "Liebesbetrug"
+    ]
+  },
+  {
+    "title": "Collections for a fictitious investment platform",
+    "source": "FATF / Egmont Group / INTERPOL",
+    "url": "https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Methodsandtrends/illicit-financial-flows-cyber-enabled-fraud.html",
+    "as_of": "2023-11-09",
+    "summary": "An apparent trading service may collect customer deposits for an unrelated network and move them onwards.",
+    "indicators": [
+      "The stated investment provider cannot be connected to the account collecting payments.",
+      "Customers report deposits on a trading platform but the recipient rapidly redistributes the funds."
+    ],
+    "review": "Can the platform, payment provider and custody arrangement be verified independently?",
+    "keywords": [
+      "investment fraud",
+      "investment scam",
+      "online trading",
+      "crypto scam",
+      "Anlagebetrug",
+      "Kryptobetrug",
+      "Handelsplattform",
+      "Onlinebetrug"
+    ]
+  },
+  {
+    "title": "Supplier payment diversion by business email compromise",
+    "source": "FinCEN (FIN-2016-A003)",
+    "url": "https://www.fincen.gov/resources/statutes-regulations/guidance/advisory-financial-institutions-e-mail-compromise-fraud/",
+    "as_of": "2016-09-06",
+    "summary": "A fraudulent change to payment instructions can direct the proceeds of a genuine sale to an impostor.",
+    "indicators": [
+      "An email changes the established payment details for an existing supplier.",
+      "The request comes from an address that differs slightly from the usual contact."
+    ],
+    "review": "Has the supplier confirmed the change through a previously verified contact channel?",
+    "keywords": [
+      "BEC",
+      "business e-mail compromise",
+      "invoice fraud",
+      "wire fraud",
+      "payment fraud",
+      "Rechnungsbetrug",
+      "Zahlungsbetrug",
+      "Überweisungsbetrug",
+      "Lieferantenbetrug"
+    ]
+  },
+  {
+    "title": "Structured cash deposits into a funnel account",
+    "source": "FinCEN (FIN-2019-A006)",
+    "url": "https://www.fincen.gov/system/files/advisory/2019-08-21/Fentanyl%20Advisory%20FINAL%20508.pdf#page=10",
+    "as_of": "2019-08-21",
+    "summary": "A single account may consolidate cash from multiple locations for withdrawal elsewhere.",
+    "indicators": [
+      "Different individuals make repeated small deposits far from the customer’s usual branches.",
+      "Withdrawals concentrate in another region where the customer has no documented operations."
+    ],
+    "review": "Do branch locations, cash sales and the customer’s distribution network account for the pattern?",
+    "keywords": [
+      "structuring",
+      "smurfing",
+      "cash deposits",
+      "funnel accounts",
+      "Bargeld",
+      "Bareinzahlungen",
+      "Bargeldstückelung",
+      "Stückelung",
+      "Sammelkonto"
+    ]
+  },
+  {
+    "title": "Virtual asset consolidation and cash-out",
+    "source": "FATF",
+    "url": "https://www.fatf-gafi.org/en/publications/methodsandtrends/documents/virtual-assets-red-flag-indicators.html",
+    "as_of": "2020-09-14",
+    "summary": "A wallet can aggregate small transfers from multiple sources before the holder converts the balance into conventional currency.",
+    "indicators": [
+      "Many apparently unrelated wallets send small amounts to the same address.",
+      "The recipient quickly converts the full balance despite unusually high fees."
+    ],
+    "review": "Is the address part of a documented merchant, exchange or custody service?",
+    "keywords": [
+      "crypto",
+      "cryptocurrency",
+      "virtual assets",
+      "VASP",
+      "wallet",
+      "fiat",
+      "layering",
+      "Krypto",
+      "Kryptowährungen",
+      "Kryptowerte",
+      "Auszahlung"
+    ]
+  },
+  {
+    "title": "Obscuring virtual asset flows through mixing services",
+    "source": "FATF",
+    "url": "https://www.fatf-gafi.org/en/publications/methodsandtrends/documents/virtual-assets-red-flag-indicators.html",
+    "as_of": "2020-09-14",
+    "summary": "A mixing service can complicate the attribution of transfers between wallets. Privacy use alone does not establish illicit intent.",
+    "indicators": [
+      "Funds arrive directly from a service independently identified as a mixer.",
+      "Other evidence links the transfers to assets reported stolen."
+    ],
+    "review": "How reliable is the service attribution and is the exposure direct or indirect?",
+    "keywords": [
+      "crypto",
+      "cryptocurrency",
+      "virtual assets",
+      "VASP",
+      "bitcoin",
+      "mixer",
+      "tumbler",
+      "wallet",
+      "Krypto",
+      "Kryptowährungen",
+      "Kryptowerte",
+      "Verschleierung"
+    ]
+  },
+  {
+    "title": "Property acquisition through an undisclosed principal",
+    "source": "FATF",
+    "url": "https://www.fatf-gafi.org/en/publications/fatfrecommendations/documents/guidance-rba-real-estate-sector.html",
+    "as_of": "2022-07-26",
+    "summary": "Real estate can store proceeds for someone other than the registered purchaser.",
+    "indicators": [
+      "The ownership information for a corporate buyer does not identify who ultimately controls it.",
+      "An intermediary directs the purchase without disclosing the person represented."
+    ],
+    "review": "Who provided the purchase funds and who will receive rent or resale proceeds?",
+    "keywords": [
+      "real estate",
+      "property",
+      "beneficial ownership",
+      "UBO",
+      "Immobilien",
+      "Immobilienkauf",
+      "Immobiliengeldwäsche",
+      "Grundstück",
+      "wirtschaftlich Berechtigter"
+    ]
+  },
+  {
+    "title": "Opaque art and antiquities sales",
+    "source": "FATF",
+    "url": "https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Methodsandtrends/Money-Laundering-Terrorist-Financing-Art-Antiquities-Market.html",
+    "as_of": "2023-02-27",
+    "summary": "Intermediaries and incomplete ownership histories can conceal who benefits from the sale of a cultural object.",
+    "indicators": [
+      "The agent cannot establish the identity of the seller represented.",
+      "The invoice conflicts with the documented chain of ownership of the object."
+    ],
+    "review": "Can independent records reconcile the object’s provenance, the seller’s mandate and the payment recipient?",
+    "keywords": [
+      "art market",
+      "antiquities",
+      "provenance",
+      "cultural property",
+      "Kunsthandel",
+      "Kunstmarkt",
+      "Antiquitäten",
+      "Kulturgüter",
+      "Provenienz"
+    ]
+  }
+]

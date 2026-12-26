@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fincrime-mcp-server"
+version = "0.1.0"
+description = "FinCrime MCP by FinCrime Watchdog — source-backed financial crime research over stdio"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{name = "FinCrime Watchdog"}]
+dependencies = [
+  "mcp>=1.23,<2",
+  "httpx>=0.28.1,<1",
+  "pydantic>=2.11,<3",
+  "pycountry>=24.6",
+  "beautifulsoup4>=4.13,<5",
+  "defusedxml>=0.7.1,<1",
+]
+
+[project.scripts]
+fincrime-mcp = "fincrime_mcp.server:main"
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ruff>=0.12,<1"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fincrime_mcp"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+extend-select = ["I", "UP", "B"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/src/fincrime_mcp",
+  "/tests",
+  "/docs",
+  "/examples",
+  "/README.md",
+  "/LICENSE",
+  "/CONTRIBUTING.md",
+  "/Dockerfile",
+  "/.dockerignore",
+  "/uv.lock",
+]
